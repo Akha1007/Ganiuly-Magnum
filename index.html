@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Russo+One&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="about-page">
+    <div class="noise"></div>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="Home">
+          <span class="brand-mark">M</span>
+          <span>MY STORY</span>
+        </a>
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a class="active" href="index.html">Home</a>
+          <a href="hobbies.html">Hobbies</a>
+          <a href="inspiration.html">Inspiration</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal blog · 2010</p>
+          <h1>Hello!<br /><span>That's me</span></h1>
+          <p class="intro">
+            I was born in Aktobe on June 21, 2010. I currently live in Astana
+            and study at BIL in Kokshetau.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="hobbies.html">My hobbies <span>↗</span></a>
+            <a class="text-link" href="#story">My story <span>↓</span></a>
+          </div>
+        </div>
+
+        <div class="portrait-wrap" id="portrait">
+          <div class="portrait-ring"></div>
+          <div class="portrait-card">
+            <div class="photo-placeholder portrait-placeholder">
+              <img src="assets/photos/childhood.JPG" alt="My childhood photo" />
+              <span>MY PHOTO</span>
+            </div>
+          </div>
+          <div class="floating-tag tag-top">ACTOBE</div>
+          <div class="floating-tag tag-bottom">ASTANA</div>
+        </div>
+      </section>
+
+      <section class="story container" id="story">
+        <div class="section-heading">
+          <p class="eyebrow">01 · about me</p>
+          <h2>Two cities,<br />one story</h2>
+        </div>
+        <div class="story-grid">
+          <article class="fact-card">
+            <span class="fact-number">01</span>
+            <div>
+              <p class="fact-label">Born</p>
+              <h3>Aktobe</h3>
+              <p>June 21, 2010</p>
+            </div>
+          </article>
+          <article class="fact-card">
+            <span class="fact-number">02</span>
+            <div>
+              <p class="fact-label">Current city</p>
+              <h3>Astana</h3>
+              <p>The capital of Kazakhstan</p>
+            </div>
+          </article>
+          <article class="fact-card">
+            <span class="fact-number">03</span>
+            <div>
+              <p class="fact-label">Studies</p>
+              <h3>Kokshetau BIL</h3>
+              <p>Moving forward and learning</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <p>MY STORY © 2026</p>
+      <div class="page-dots" aria-label="Pages">
+        <a class="active" href="index.html" aria-label="Page 1"></a>
+        <a href="hobbies.html" aria-label="Page 2"></a>
+        <a href="inspiration.html" aria-label="Page 3"></a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

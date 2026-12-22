@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e52a25"/>
+      <stop offset="1" stop-color="#7d0d18"/>
+    </linearGradient>
+  </defs>
+  <rect width="390" height="500" fill="url(#bg)"/>
+  <path d="M195 100c78 0 126 54 126 130 0 118-56 204-126 204S69 348 69 230c0-76 48-130 126-130z" fill="#e8b38d"/>
+  <path d="M69 500c15-116 60-180 126-180s111 64 126 180z" fill="#111318"/>
+  <path d="M82 221c10-98 55-150 113-150 62 0 112 58 113 150-43-45-77-65-113-65-36 0-70 20-113 65z" fill="#111318"/>
+  <path d="M195 72c58 0 104 38 123 104-42-30-78-44-123-44-44 0-82 14-123 44 19-66 65-104 123-104z" fill="#c81723"/>
+  <path d="M82 221c27-20 65-36 113-36s86 16 113 36c-9 91-49 151-113 151S91 312 82 221z" fill="#d52b32" stroke="#111318" stroke-width="7"/>
+  <path d="M195 188v199M82 221l226 0M91 252l208-31M299 252l-208-31M195 188l-82 150M195 188l82 150" fill="none" stroke="#111318" stroke-width="5" opacity=".7"/>
+  <ellipse cx="195" cy="260" rx="82" rx="82" fill="none"/>
+  <ellipse cx="195" cy="260" rx="82" ry="82" fill="none"/>
+</svg>
